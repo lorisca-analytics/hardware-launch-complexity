@@ -1,0 +1,66 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 820 722' width='820' height='722'>
+<rect width='820' height='722' fill='#ffffff'/>
+<line x1='400' y1='24' x2='400' y2='682' stroke='#dedbd2'/>
+<text x='400' y='18' font-size='11' fill='#6b6963' text-anchor='middle' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>1</text>
+<line x1='500' y1='24' x2='500' y2='682' stroke='#dedbd2'/>
+<text x='500' y='18' font-size='11' fill='#6b6963' text-anchor='middle' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>2</text>
+<line x1='600' y1='24' x2='600' y2='682' stroke='#dedbd2'/>
+<text x='600' y='18' font-size='11' fill='#6b6963' text-anchor='middle' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>3</text>
+<line x1='700' y1='24' x2='700' y2='682' stroke='#dedbd2'/>
+<text x='700' y='18' font-size='11' fill='#6b6963' text-anchor='middle' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>4</text>
+<text x='12' y='52' font-size='13' fill='#22211f' text-anchor='start' font-weight='600' font-family='Archivo, Helvetica, Arial, sans-serif'>Structural, average 3.38</text>
+<text x='290' y='73' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Size (budget)</text>
+<rect x='300' y='61' width='400' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='95' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Size (team members)</text>
+<rect x='300' y='83' width='300' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='117' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Project duration</text>
+<rect x='300' y='105' width='300' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='139' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Project objectives</text>
+<rect x='300' y='127' width='200' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='161' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Clarity of scope</text>
+<rect x='300' y='149' width='300' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='183' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Interdependence of activities</text>
+<rect x='300' y='171' width='400' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='205' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Variety of activities</text>
+<rect x='300' y='193' width='400' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='227' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Regulatory compliance in five markets</text>
+<rect x='300' y='215' width='400' height='15' rx='3' fill='#faeeda' stroke='#854f0b'/>
+<text x='12' y='262' font-size='13' fill='#22211f' text-anchor='start' font-weight='600' font-family='Archivo, Helvetica, Arial, sans-serif'>Socio-political, average 3.55</text>
+<text x='290' y='283' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Importance of the project</text>
+<rect x='300' y='271' width='400' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='305' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Interested parties</text>
+<rect x='300' y='293' width='400' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='327' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Categories of stakeholders</text>
+<rect x='300' y='315' width='400' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='349' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Interaction among stakeholders</text>
+<rect x='300' y='337' width='300' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='371' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Organizational project structure</text>
+<rect x='300' y='359' width='300' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='393' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Location of team members</text>
+<rect x='300' y='381' width='400' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='415' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Level of transparency</text>
+<rect x='300' y='403' width='200' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='437' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Cultural variety</text>
+<rect x='300' y='425' width='400' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='459' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Conflicting priorities</text>
+<rect x='300' y='447' width='300' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='481' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Leadership style</text>
+<rect x='300' y='469' width='400' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='503' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Joint venture and IP governance</text>
+<rect x='300' y='491' width='400' height='15' rx='3' fill='#faeeda' stroke='#854f0b'/>
+<text x='12' y='538' font-size='13' fill='#22211f' text-anchor='start' font-weight='600' font-family='Archivo, Helvetica, Arial, sans-serif'>Emergent, average 3.50</text>
+<text x='290' y='559' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Technological degree of innovation</text>
+<rect x='300' y='547' width='300' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='581' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>New technologies or methods</text>
+<rect x='300' y='569' width='300' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='603' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Expected need to adapt</text>
+<rect x='300' y='591' width='400' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='625' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>External non-controllable risks</text>
+<rect x='300' y='613' width='400' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='647' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Predictability of risks</text>
+<rect x='300' y='635' width='400' height='15' rx='3' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='290' y='669' font-size='12' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Business model risk at scale</text>
+<rect x='300' y='657' width='300' height='15' rx='3' fill='#faeeda' stroke='#854f0b'/>
+<rect x='300' y='695' width='14' height='12' fill='#faeeda' stroke='#854f0b'/>
+<text x='320' y='706' font-size='12' fill='#6b6963' text-anchor='start' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>rows I added to the standard model</text>
+</svg>

@@ -1,0 +1,10 @@
+id,name,duration,depends_on,source
+charter,Project charter,12,,plan network diagram
+design,Filtration design,25,,plan network diagram
+prototype,Prototype build,30,design:SS:19,plan network diagram (starts Day 20 while design runs)
+lab,Lab testing,30,prototype,plan network diagram
+factory,Factory setup,45,prototype,plan network diagram
+certifications,Certifications in five markets,60,design,plan CPM table
+partnerships,Platform partnerships,50,charter,plan CPM table
+production,Mass production,40,factory|lab|certifications,plan network diagram (certifications link assumed)
+rollout,Launch rollout,30,production|partnerships,assumed: fills Day 135 to 164 with no task in the plan network

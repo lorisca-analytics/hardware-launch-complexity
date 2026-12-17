@@ -1,0 +1,26 @@
+category,dimension,score,added_by_me
+structural,Size (budget),4,no
+structural,Size (team members),3,no
+structural,Project duration,3,no
+structural,Project objectives,2,no
+structural,Clarity of scope,3,no
+structural,Interdependence of activities,4,no
+structural,Variety of activities,4,no
+structural,Regulatory compliance in five markets,4,yes
+socio-political,Importance of the project,4,no
+socio-political,Interested parties,4,no
+socio-political,Categories of stakeholders,4,no
+socio-political,Interaction among stakeholders,3,no
+socio-political,Organizational project structure,3,no
+socio-political,Location of team members,4,no
+socio-political,Level of transparency,2,no
+socio-political,Cultural variety,4,no
+socio-political,Conflicting priorities,3,no
+socio-political,Leadership style,4,no
+socio-political,Joint venture and IP governance,4,yes
+emergent,Technological degree of innovation,3,no
+emergent,New technologies or methods,3,no
+emergent,Expected need to adapt,4,no
+emergent,External non-controllable risks,4,no
+emergent,Predictability of risks,4,no
+emergent,Business model risk at scale,3,yes

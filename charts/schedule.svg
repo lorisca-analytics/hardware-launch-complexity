@@ -1,0 +1,50 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 860 406' width='860' height='406'>
+<rect width='860' height='406' fill='#ffffff'/>
+<line x1='230.0' y1='32' x2='230.0' y2='346' stroke='#dedbd2'/>
+<text x='230.0' y='26' font-size='11' fill='#6b6963' text-anchor='middle' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Day 1</text>
+<line x1='329.0' y1='32' x2='329.0' y2='346' stroke='#dedbd2'/>
+<text x='329.0243902439024' y='26' font-size='11' fill='#6b6963' text-anchor='middle' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Day 30</text>
+<line x1='431.5' y1='32' x2='431.5' y2='346' stroke='#dedbd2'/>
+<text x='431.4634146341464' y='26' font-size='11' fill='#6b6963' text-anchor='middle' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Day 60</text>
+<line x1='533.9' y1='32' x2='533.9' y2='346' stroke='#dedbd2'/>
+<text x='533.9024390243902' y='26' font-size='11' fill='#6b6963' text-anchor='middle' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Day 90</text>
+<line x1='636.3' y1='32' x2='636.3' y2='346' stroke='#dedbd2'/>
+<text x='636.3414634146341' y='26' font-size='11' fill='#6b6963' text-anchor='middle' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Day 120</text>
+<line x1='738.8' y1='32' x2='738.8' y2='346' stroke='#dedbd2'/>
+<text x='738.780487804878' y='26' font-size='11' fill='#6b6963' text-anchor='middle' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Day 150</text>
+<line x1='786.6' y1='32' x2='786.6' y2='346' stroke='#dedbd2'/>
+<text x='786.5853658536586' y='26' font-size='11' fill='#6b6963' text-anchor='middle' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Day 164</text>
+<text x='218' y='62' font-size='13' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Project charter</text>
+<rect x='271.0' y='54' width='245.9' height='6' fill='#e8e6df'/>
+<rect x='230.0' y='46' width='41.0' height='22' rx='4' fill='#e8e6df' stroke='#6b6963'/>
+<text x='524.829268292683' y='62' font-size='11' fill='#6b6963' text-anchor='start' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>float 72</text>
+<text x='218' y='96' font-size='13' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Filtration design</text>
+<rect x='230.0' y='80' width='85.4' height='22' rx='4' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='218' y='130' font-size='13' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Prototype build</text>
+<rect x='294.9' y='114' width='102.4' height='22' rx='4' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='218' y='164' font-size='13' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Certifications in five markets</text>
+<rect x='520.2' y='156' width='30.7' height='6' fill='#e8e6df'/>
+<rect x='315.4' y='148' width='204.9' height='22' rx='4' fill='#faeeda' stroke='#854f0b'/>
+<text x='558.9756097560976' y='164' font-size='11' fill='#6b6963' text-anchor='start' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>float 9</text>
+<text x='218' y='198' font-size='13' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Platform partnerships</text>
+<rect x='441.7' y='190' width='245.9' height='6' fill='#e8e6df'/>
+<rect x='271.0' y='182' width='170.7' height='22' rx='4' fill='#e8e6df' stroke='#6b6963'/>
+<text x='695.5609756097562' y='198' font-size='11' fill='#6b6963' text-anchor='start' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>float 72</text>
+<text x='218' y='232' font-size='13' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Lab testing</text>
+<rect x='499.8' y='224' width='51.2' height='6' fill='#e8e6df'/>
+<rect x='397.3' y='216' width='102.4' height='22' rx='4' fill='#e8e6df' stroke='#6b6963'/>
+<text x='558.9756097560976' y='232' font-size='11' fill='#6b6963' text-anchor='start' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>float 15</text>
+<text x='218' y='266' font-size='13' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Factory setup</text>
+<rect x='397.3' y='250' width='153.7' height='22' rx='4' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='218' y='300' font-size='13' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Mass production</text>
+<rect x='551.0' y='284' width='136.6' height='22' rx='4' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='218' y='334' font-size='13' fill='#22211f' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>Launch rollout</text>
+<rect x='687.6' y='318' width='102.4' height='22' rx='4' fill='#e1f5ee' stroke='#0f6e56' stroke-dasharray='5 3'/>
+<text x='679.560975609756' y='334' font-size='11' fill='#6b6963' text-anchor='end' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>assumed, no task in the plan's network</text>
+<rect x='230' y='363' width='14' height='12' fill='#e1f5ee' stroke='#0f6e56'/>
+<text x='250' y='374' font-size='12' fill='#6b6963' text-anchor='start' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>critical, zero float</text>
+<rect x='390' y='363' width='14' height='12' fill='#faeeda' stroke='#854f0b'/>
+<text x='410' y='374' font-size='12' fill='#6b6963' text-anchor='start' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>closest to critical</text>
+<rect x='550' y='367' width='24' height='6' fill='#e8e6df'/>
+<text x='580' y='374' font-size='12' fill='#6b6963' text-anchor='start' font-weight='400' font-family='Archivo, Helvetica, Arial, sans-serif'>float</text>
+</svg>
